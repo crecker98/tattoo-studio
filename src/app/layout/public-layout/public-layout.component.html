@@ -1,0 +1,29 @@
+<!-- NAVBAR -->
+<header #navbar
+  class="fixed top-0 left-0 w-full z-50 backdrop-blur-sm transition-all duration-300">
+
+  <nav class="max-w-7xl mx-auto flex justify-between items-center px-6 h-24">
+    <div #logo class="text-3xl font-bold tracking-tight">
+      TattooStudio
+    </div>
+
+    <ul class="flex gap-6 text-lg font-medium">
+      <li><a href="#" class="hover:text-gray-400">Home</a></li>
+      <li><a href="tattoo-artists" class="hover:text-gray-400">Artisti</a></li>
+      <li><a href="gallery" class="hover:text-gray-400">Portfolio</a></li>
+      <li><a href="contact" class="hover:text-gray-400">Contatti</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- SPACER per non coprire il contenuto -->
+<div class="h-24"></div>
+
+<router-outlet />
+
+<!-- FOOTER -->
+<footer class="bg-black text-white py-10 mt-20">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <p>&copy; 2025 Art Tattoo Studio</p>
+  </div>
+</footer>
